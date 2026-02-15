@@ -1,8 +1,8 @@
 const express = require('express');
 const app = express();
 
-app.get('/', (req, res) => {
-  res.send('Hello, world!');
+app.get('/tone', (req, res) => {
+  res.send('Hello, Tone!');
 });
 
 app.listen(3000, () => {
