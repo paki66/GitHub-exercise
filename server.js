@@ -1,7 +1,7 @@
 const express = require('express');
 const app = express();
 
-app.get('/paki', (req, res) => {
+app.get('/paki-hapines', (req, res) => {
   res.send('Hello, Paki!');
 });
 
